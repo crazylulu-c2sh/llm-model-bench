@@ -22,7 +22,7 @@ export const bench: Messages["bench"] = {
 
   // Connect / detect
   detectButton: "Connect / Detect",
-  detectAria: "Connect and detect provider",
+  detectAria: "Connect / Detect: Connect and detect provider",
   detecting: "Detecting provider…",
   apiKeyLabel: "API key (optional)",
   apiKeyPlaceholder: "Bearer / gateway key",
@@ -171,9 +171,9 @@ export const bench: Messages["bench"] = {
 
   // Bench run action
   runSelected: "Bench selected models",
-  runSelectedAria: "Run bench on selected models",
+  runSelectedAria: "Bench selected models: Run bench on selected models",
   runMissing: "Missing scenarios only",
-  runMissingAria: "Run bench only for scenarios missing latest-settings results",
+  runMissingAria: "Missing scenarios only: Run bench only for scenarios missing latest-settings results",
   selectScenarioTitle: "Select at least one scenario to run",
   pauseBtn: "Pause",
   pauseBtnAria: "Pause the running bench",
@@ -227,11 +227,11 @@ export const bench: Messages["bench"] = {
   resultsTableHeading: "Results table",
   tokenPreview: "Token preview (stream)",
   logHeading: "Log",
-  collapseServerRuns: "Collapse server run list",
-  loadServerRuns: "Load the bench runs stored on the server",
+  collapseServerRuns: "Collapse list: Collapse server run list",
+  loadServerRuns: "Server run list: Load the bench runs stored on the server",
   collapseList: "Collapse list",
   serverRunsList: "Server run list",
-  downloadLastJsonAria: "Download last results JSON",
+  downloadLastJsonAria: "Export last results JSON: Download last results JSON",
   downloadLastJson: "Export last results JSON",
   sqliteStoredRuns: "SQLite-stored runs (click for the first scenario's detail)",
   closeList: "Close list",

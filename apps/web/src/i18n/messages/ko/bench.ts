@@ -28,7 +28,7 @@ export const bench = {
 
   // 연결 / 감지
   detectButton: "연결 / 감지",
-  detectAria: "연결 및 프로바이더 감지",
+  detectAria: "연결 / 감지: 연결 및 프로바이더 감지",
   detecting: "프로바이더 감지 중…",
   apiKeyLabel: "API 키 (선택)",
   apiKeyPlaceholder: "Bearer / 게이트웨이 키",
@@ -170,9 +170,9 @@ export const bench = {
 
   // 벤치 실행 액션
   runSelected: "선택 모델 벤치",
-  runSelectedAria: "선택 모델 벤치 실행",
+  runSelectedAria: "선택 모델 벤치: 선택 모델 벤치 실행",
   runMissing: "빠진 시나리오만",
-  runMissingAria: "최신 설정 결과가 없는 시나리오만 벤치 실행",
+  runMissingAria: "빠진 시나리오만: 최신 설정 결과가 없는 시나리오만 벤치 실행",
   selectScenarioTitle: "실행할 시나리오를 1개 이상 선택하세요",
   pauseBtn: "일시정지",
   pauseBtnAria: "벤치 실행 일시정지",
@@ -226,12 +226,12 @@ export const bench = {
   resultsTableHeading: "결과 테이블",
   tokenPreview: "토큰 프리뷰 (스트림)",
   logHeading: "로그",
-  collapseServerRuns: "서버 런 목록 접기",
-  loadServerRuns: "서버에 저장된 벤치 런 목록 불러오기",
+  collapseServerRuns: "목록 접기: 서버 런 목록 접기",
+  loadServerRuns: "서버 런 목록: 서버에 저장된 벤치 런 목록 불러오기",
   collapseList: "목록 접기",
   serverRunsList: "서버 런 목록",
-  downloadLastJsonAria: "마지막 결과 JSON 다운로드",
-  downloadLastJson: "마지막 결과 JSON보내기",
+  downloadLastJsonAria: "마지막 결과 JSON 내보내기: 마지막 결과 JSON 다운로드",
+  downloadLastJson: "마지막 결과 JSON 내보내기",
   sqliteStoredRuns: "SQLite 저장 런 (클릭 시 첫 시나리오 상세)",
   closeList: "목록 닫기",
   docLoading: "문서 로딩 중…",

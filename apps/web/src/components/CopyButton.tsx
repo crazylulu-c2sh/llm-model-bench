@@ -72,7 +72,7 @@ export function CopyButton({
       onClick={onCopy}
       disabled={isDisabled}
       title={title ?? resolvedLabel}
-      aria-label={copied ? resolvedCopiedLabel : (title ?? resolvedLabel)}
+      aria-label={copied ? resolvedCopiedLabel : title ? `${resolvedLabel}: ${title}` : resolvedLabel}
       className="inline-flex min-h-6 shrink-0 items-center gap-1 rounded border border-[var(--border)] px-1.5 py-0.5 text-[11px] font-medium text-[var(--muted)] transition-colors hover:bg-[var(--surface)] hover:text-[var(--foreground)] disabled:cursor-not-allowed disabled:opacity-50"
     >
       {copied ? (

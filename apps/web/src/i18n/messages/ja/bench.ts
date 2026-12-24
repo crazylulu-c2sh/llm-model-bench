@@ -22,7 +22,7 @@ export const bench: Messages["bench"] = {
 
   // 接続 / 検出
   detectButton: "接続 / 検出",
-  detectAria: "接続してプロバイダーを検出",
+  detectAria: "接続 / 検出: 接続してプロバイダーを検出",
   detecting: "プロバイダーを検出中…",
   apiKeyLabel: "API キー (任意)",
   apiKeyPlaceholder: "Bearer / ゲートウェイキー",
@@ -171,9 +171,9 @@ export const bench: Messages["bench"] = {
 
   // ベンチ実行アクション
   runSelected: "選択モデルをベンチ",
-  runSelectedAria: "選択モデルのベンチを実行",
+  runSelectedAria: "選択モデルをベンチ: 選択モデルのベンチを実行",
   runMissing: "未測定シナリオのみ",
-  runMissingAria: "最新設定の結果がないシナリオだけベンチを実行",
+  runMissingAria: "未測定シナリオのみ: 最新設定の結果がないシナリオだけベンチを実行",
   selectScenarioTitle: "実行するシナリオを 1 つ以上選択してください",
   pauseBtn: "一時停止",
   pauseBtnAria: "実行中のベンチを一時停止",
@@ -228,11 +228,11 @@ export const bench: Messages["bench"] = {
   resultsTableHeading: "結果テーブル",
   tokenPreview: "トークンプレビュー (ストリーム)",
   logHeading: "ログ",
-  collapseServerRuns: "サーバーラン一覧を折りたたむ",
-  loadServerRuns: "サーバーに保存されたベンチランの一覧を読み込む",
+  collapseServerRuns: "一覧を折りたたむ: サーバーラン一覧を折りたたむ",
+  loadServerRuns: "サーバーラン一覧: サーバーに保存されたベンチランの一覧を読み込む",
   collapseList: "一覧を折りたたむ",
   serverRunsList: "サーバーラン一覧",
-  downloadLastJsonAria: "最後の結果 JSON をダウンロード",
+  downloadLastJsonAria: "最後の結果 JSON をエクスポート: 最後の結果 JSON をダウンロード",
   downloadLastJson: "最後の結果 JSON をエクスポート",
   sqliteStoredRuns: "SQLite 保存ラン (クリックで最初のシナリオ詳細)",
   closeList: "一覧を閉じる",
